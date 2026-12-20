@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+private-research/
+node_modules/
+.next/
+.DS_Store
+Thumbs.db
